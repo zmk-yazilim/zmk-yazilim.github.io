@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ZMK Yazılım e-Ailem uygulamasının gizlilik politikası."><title>e-Ailem Gizlilik Politikası | ZMK Yazılım</title><link rel="canonical" href="https://zmk-yazilim.github.io/eailem-gizlilik.html"><style>body{margin:0;background:#f6f4f0;color:#1b1b1f;font:17px/1.75 system-ui,sans-serif}main{max-width:850px;margin:40px auto;background:white;padding:40px;border-radius:18px}h1{font-size:30px;line-height:1.3}h1 span{color:#8a6a10}h2{font-size:22px;margin-top:32px}ul{padding-left:22px}li{margin:4px 0}a{color:#7a5400;overflow-wrap:anywhere}footer{border-top:1px solid #e6e1d8;margin-top:32px;padding-top:20px;font-size:15px}@media(max-width:600px){main{margin:0;padding:24px;border-radius:0}h1{font-size:26px}}</style></head><body><main><h1>e-Ailem — <span>Gizlilik Politikası</span></h1>
+<p>10 Aralık 2026 | Geliştirici: ZMK Yazılım | Uygulama: e-Ailem (com.zmk.eailem)</p>
+
+<h2>1. Kapsam</h2>
+<p>Bu metin e-Ailem uygulamasının (Android ve iOS) verileri nasıl işlediğini açıklar. e-Ailem, bir ailenin takvimini, görevlerini, listelerini ve harcamalarını aile üyeleri arasında paylaşmak için kullanılır. Bu yüzden girdiğiniz kayıtlar, aynı ailedeki diğer üyelerin telefonlarında da görünür.</p>
+<p>Geliştirici: ZMK Yazılım. İletişim: <a href="mailto:zmkyazilim42@gmail.com">zmkyazilim42@gmail.com</a>.</p>
+
+<h2>2. Hesap bilgileri</h2>
+<p>Uygulamayı kullanmak için e-posta adresi ve şifreyle hesap açılır. Hesap işlemleri Google Firebase Authentication ile yapılır; şifreniz geliştiriciye iletilmez ve geliştirici tarafından görülemez. Aileye katılırken adınız ve rolünüz (ör. anne, baba) aile üyesi kaydı olarak saklanır.</p>
+
+<h2>3. Aileyle paylaşılan kayıtlar</h2>
+<p>Aşağıdaki kayıtlar, aile üyelerinin telefonları arasında anında eşitlenebilmesi için Google Firebase (Cloud Firestore) üzerinde saklanır:</p>
+<ul>
+<li>Etkinlikler, görevler, tekrarlar ve hatırlatma ayarları</li>
+<li>Market listesi, “Şu an markette” durumu ve yemek planı</li>
+<li>Görev puanları ve ödül hedefleri</li>
+<li>Doğum günleri, yıldönümleri ve özel günler</li>
+<li>Aile harcamaları (tutar, tür, tarih, kimin ödediği)</li>
+<li>Aile sohbetindeki mesajlar</li>
+<li>Aile üyelerinin adları ve aileye katılım için oluşturulan davet kodları</li>
+</ul>
+<p>Bu kayıtları yalnızca o ailenin hesaplı üyeleri okuyup değiştirebilir; sunucudaki güvenlik kuralları bunu her istekte denetler. Kayıtlar geliştiricinin reklam, profil çıkarma veya satış amacıyla kullandığı veriler değildir.</p>
+
+<h2>4. Çocuklara ait bilgiler</h2>
+<p>Çocuklar uygulamada hesap açmaz. Ebeveyn, çocuğunu aile üyesi olarak ekleyebilir; bu durumda çocuğun adı, isteğe bağlı doğum günü, ona verilen görevler, puanları ve ödülleri ebeveyn tarafından girilir ve yalnızca aile üyelerince görülür. Ebeveyn, çocuğu aileden çıkararak bu kayıtları silebilir. e-Ailem çocuklara yönelik reklam göstermez ve çocuklardan doğrudan veri toplamaz.</p>
+
+<h2>5. Fotoğraflar</h2>
+<p><strong>Etkinlik ve görev fotoğrafları:</strong> Bir kayda kamera veya galeriden fotoğraf eklerseniz, fotoğraf telefonda küçültülür ve Firebase Storage’a (Avrupa, Frankfurt) yüklenir. Yalnızca aile üyeleri görebilir. Kayıt silindiğinde ya da fotoğraf değiştirildiğinde eski fotoğraf da silinir.</p>
+<p><strong>Kişi fotoğrafları:</strong> Aile üyelerine koyduğunuz profil fotoğrafları yalnızca kendi telefonunuzda saklanır; sunucuya gönderilmez ve Google/iCloud cihaz yedeğine dahil edilmez.</p>
+
+<h2>6. Mikrofon ve sesle ekleme</h2>
+<p>Sesle ekleme yalnızca mikrofon düğmesine dokunduğunuzda çalışır. Konuşmanız, telefonunuzun konuşma tanıma hizmetiyle (Android’de genellikle Google, iPhone’da Apple) metne çevrilir; bu hizmet sesi işlemek için kendi sunucularını kullanabilir ve kendi gizlilik koşullarına tabidir. e-Ailem ses kaydı saklamaz; yalnızca ortaya çıkan metni, siz kaydetmeyi onaylarsanız, kayıt olarak kullanır.</p>
+
+<h2>7. Bildirimler</h2>
+<p>Hatırlatmalar ve sabah özeti telefonda hesaplanıp telefonda kurulur. Bir aile üyesi etkinlik, görev, market ürünü veya mesaj eklediğinde diğer üyelere anlık bildirim gönderebilmek için telefonunuzun bildirim adresi (Firebase Cloud Messaging belirteci) ve platform bilgisi aile kaydında saklanır. Bildirimleri gönderen sunucu işlevleri Avrupa’da (Frankfurt) çalışır. Bildirim iznini telefon ayarlarından istediğiniz zaman kapatabilirsiniz.</p>
+
+<h2>8. Geri bildirim ve destek</h2>
+<p>Uygulama içinden geri bildirim gönderirseniz yazdığınız metin, seçtiğiniz tür (öneri, hata, diğer), uygulama sürümü ve telefon modeli hesabınızla ilişkilendirilerek saklanır. Bu kayıtları yalnızca geliştirici okuyabilir; başka kullanıcılar göremez. Destek için e-posta gönderirseniz e-posta adresiniz ve mesajınız yalnızca talebinize yanıt vermek için kullanılır. Destek alırken şifrenizi göndermeyin.</p>
+
+<h2>9. Telefonda saklananlar</h2>
+<p>Tema, dil, hatırlatma ve sabah özeti tercihleri, uygulama kilidi ayarı ve kişi fotoğrafları telefonda saklanır. Uygulama kilidi, telefonun parmak izi, yüz tanıma veya ekran kilidi özelliklerini kullanır; biyometrik verileriniz uygulamaya iletilmez.</p>
+
+<h2>10. Reklam, analiz ve satış</h2>
+<p>e-Ailem reklam göstermez, uygulama içi satın alma içermez ve reklam veya analiz amaçlı üçüncü taraf araç kullanmaz. Verileriniz satılmaz ve reklam amacıyla paylaşılmaz.</p>
+
+<h2>11. Hizmet sağlayıcılar ve aktarım</h2>
+<p>Hesap, veri saklama, fotoğraf ve bildirim hizmetleri Google LLC’nin Firebase altyapısıyla sağlanır. Google bu hizmetleri sunarken IP adresi ve cihaz bilgileri gibi teknik verileri işleyebilir. Veriler aktarım sırasında şifrelenir (TLS). Bazı veriler Türkiye dışındaki sunucularda işlenebilir.</p>
+
+<h2>12. Saklama ve silme</h2>
+<p>Kayıtlar, siz veya ailenizdeki diğer üyeler silene kadar saklanır. Hesabınızı uygulamada <strong>Ayarlar → Hesap → Hesabımı sil</strong> bölümünden ya da uygulama dışından <a href="https://eailem-dev.web.app/hesap-sil">hesap silme sayfasından</a> silebilirsiniz:</p>
+<ul>
+<li>Ailede hesabı olan başka biri varsa: hesabınız, üyelik kaydınız, yalnızca sizin için olan etkinlikler, size verilen görevler (fotoğraflarıyla), sohbette yazdığınız mesajlar, davet kodlarınız, gönderdiğiniz geri bildirimler ve bildirim adresiniz silinir. Market, yemek planı ve harcamalar gibi ailenin ortak kayıtları diğer üyelerde kalır.</li>
+<li>Ailede hesabı olan son kişi sizseniz: ailenin bütün kayıtları, çocuk kayıtları ve fotoğrafları da silinir.</li>
+</ul>
+<p>Silme işlemi geri alınamaz. Silme ile ilgili talepleriniz için <a href="mailto:zmkyazilim42@gmail.com">zmkyazilim42@gmail.com</a> adresine yazabilirsiniz.</p>
+
+<h2>13. Haklarınız</h2>
+<p>Kişisel verilerinize erişme, düzeltilmesini veya silinmesini isteme haklarına sahipsiniz. Kayıtlarınızın çoğunu uygulama içinden doğrudan düzenleyip silebilirsiniz; diğer talepleriniz için destek adresine yazın.</p>
+
+<h2>14. Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada yeni tarihle yayımlanır.</p>
+<footer><p>İletişim: <a href="mailto:zmkyazilim42@gmail.com">zmkyazilim42@gmail.com</a> · <a href="/eailem/">e-Ailem tanıtım sayfası</a></p><p>Hizmet sağlayıcı bilgileri: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a></p></footer></main></body></html>
